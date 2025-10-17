@@ -10,7 +10,13 @@ pip install -r requirements.txt
 cp .env.example .env   # add your key
 python generate_images.py
 python make_mosaic.py
+python visualize_variation.py #edit the top to toggle between the analysis modes
 ```
+
+## Outputs
+
+![10×10 mosaic](artifacts/mosaic_10x10.png)
+![5×2 strip](artifacts/strip_5x2.png)
 
 ### License
 

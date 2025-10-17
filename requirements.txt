@@ -1,3 +1,14 @@
 openai>=1.40.0
 pillow>=10.0.0
 python-dotenv>=1.0.0
+
+# For visualization
+umap-learn
+pillow
+numpy
+opencv-python
+
+# Optional: full semantic mode
+torch
+torchvision
+open-clip-torch
